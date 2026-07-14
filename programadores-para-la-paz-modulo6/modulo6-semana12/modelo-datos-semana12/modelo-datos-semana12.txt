@@ -1,0 +1,17 @@
+Modelo de datos
+
+Entidad: Causa
+- id
+- titulo
+- descripción
+- fecha
+
+Esta entidad almacena la información principal de cada causa creada por la comunidad.
+
+Entidad: Apoyo
+- id
+- causa_id
+- nombre
+- fecha
+
+Esta entidad registra las personas que apoyan una causa y relaciona cada apoyo con la causa correspondiente mediante el campo causa_id.
